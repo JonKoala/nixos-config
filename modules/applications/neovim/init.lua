@@ -4,8 +4,8 @@ require("gruvbox").setup({
   contrast = "hard",
   transparent_mode = true
 })
-
 vim.cmd.colorscheme("gruvbox")
+
 
 vim.opt.number = true
 vim.opt.relativenumber = true
@@ -13,8 +13,10 @@ vim.opt.scrolloff = 5
 vim.opt.expandtab = true
 vim.opt.shiftwidth = 2
 vim.opt.tabstop = 2
-
 vim.opt.clipboard:append({"unnamedplus"})
+
+
+vim.keymap.set('t', '<Esc>', '<C-\\><C-n>')
 
 local snacks = require("snacks")
 snacks.setup({ image = { enabled = true, math = { enabled = false } } })
@@ -62,6 +64,7 @@ vim.api.nvim_create_autocmd("FileType", {
     vim.treesitter.start(args.buf)
   end,
 })
+
 
 require('mini.icons').setup()
 
