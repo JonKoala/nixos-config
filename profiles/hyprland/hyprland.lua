@@ -76,7 +76,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd(terminal, { workspace = "1 silent" })
 
     -- special cases where the window creation process is borked
-    startup_workspace("vesktop", 7, 2, 3000)
+    startup_workspace("vesktop", 7, 2, 5000)
     startup_workspace("google-chrome", 9, 10, 2000)
     hl.exec_cmd("vesktop")
     hl.exec_cmd("google-chrome-stable")
